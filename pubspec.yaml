@@ -1,7 +1,9 @@
 name: modular_navigation
 description: Modular Navigation
 version: 0.0.30
-homepage: https://github.com/4D-Technologies/modular_navigation
+homepage: https://github.com/Objective-Holdings-Inc/modular_navigation
+repository: https://github.com/Objective-Holdings-Inc/modular_navigation
+issue_tracker: https://github.com/Objective-Holdings-Inc/modular_navigation/issues
 
 environment:
   sdk: ">=2.17.0 <3.0.0"
